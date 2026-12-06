@@ -96,7 +96,8 @@ In an isolated VirtualBox Host-only lab, Kali at `192.168.56.101` discovered Blu
 - [x] Approved lab subnet discovered through `eth1`.
 - [x] BlueMoon IP identified by matching its VM MAC address.
 - [x] BlueMoon service/version scan output recorded.
-- [ ] Copy the screenshots into `screenshots/` and add them to the Git repository.
+- [x] Screenshots added to `screenshots/` and linked above.
 - [ ] Add the saved Nmap text output files from Kali if your instructor wants raw output.
 - [ ] Confirm name and class fields before submission.
+
 
