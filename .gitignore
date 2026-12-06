@@ -1,0 +1,12 @@
+# Virtual machine disk images
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+
+# Secrets
+.env
+*.pem
+*.key
