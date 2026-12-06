@@ -1,7 +1,7 @@
 # IKB21403 Vulnerability Analysis | Active Recon Report
 
 **Week 5 · Individual VM lab**  
-**Name:** [Your name] · **Class:** [Your class / section]  
+**Name:** Natasha binti Nordin   
 **Date:** 6 December 2026
 
 ## Objective and scope
@@ -102,4 +102,3 @@ From Kali at `192.168.56.101`, I discovered BlueMoon at `192.168.56.103` on the 
 - `screenshots/05-initial-scan-wrong-ip.png`
 - `screenshots/06-bluemoon-services.png`
 
-Raw Nmap output files are in Kali's `evidence/` directory and can be added if required by the instructor.
