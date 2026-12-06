@@ -80,6 +80,16 @@ Nmap also reported `Service Info: OSs: Unix, Linux` and a Linux kernel CPE. Trea
 
 In an isolated VirtualBox Host-only lab, Kali at `192.168.56.101` discovered BlueMoon at `192.168.56.103`. The target's MAC address matched its VirtualBox adapter settings. Nmap reported FTP on TCP 21, SSH on TCP 22, and HTTP on TCP 80; 997 other tested TCP ports were closed. The product/version and OS details are remote fingerprint hints, so host-side package data would be needed to confirm exact versions and patch status.
 
+## Evidence files
+
+| File | Evidence |
+|---|---|
+| `screenshots/01-kali-host-only-network.png` | Kali VM adapter configured on the VirtualBox Host-only network |
+| `screenshots/02-bluemoon-host-only-network.png` | BlueMoon adapter on the same Host-only network; target MAC address |
+| `screenshots/03-kali-address-and-route.png` | Kali address, interface, route, and timestamp |
+| `screenshots/04-host-discovery.png` | Nmap ARP discovery of three responding hosts; BlueMoon identified at `.103` by MAC |
+| `screenshots/05-initial-scan-wrong-ip.png` | Initial attempt against Kali's own `.101` address; no target results |
+| `screenshots/06-bluemoon-services.png` | Successful service/version scan of BlueMoon at `.103` |
 ## Evidence checklist
 
 - [x] Kali address and route recorded from the VM.
@@ -89,3 +99,4 @@ In an isolated VirtualBox Host-only lab, Kali at `192.168.56.101` discovered Blu
 - [ ] Copy the screenshots into `screenshots/` and add them to the Git repository.
 - [ ] Add the saved Nmap text output files from Kali if your instructor wants raw output.
 - [ ] Confirm name and class fields before submission.
+
